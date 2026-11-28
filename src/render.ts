@@ -278,7 +278,7 @@ function details(): string {
         <ul class="facts">
           <li>${icon.cal}<span>${nb(e.dateLabel)}</span></li>
           <li>${icon.clock}<span>${nb(e.timeLabel)}</span></li>
-          <li>${icon.pin}<span>${nb(e.venue)}${e.hall ? `<small class="facts__hall">${esc(e.hall)}</small>` : ''}</span></li>
+          <li>${icon.pin}<span>${nb(e.venue)}${e.hall ? `<small class="facts__hall">${esc(e.hall)}</small>` : ''}${e.address ? `<small class="facts__address">${esc(e.address)}</small>` : ''}</span></li>
         </ul>
         ${e.timeline.length ? `<ol class="timeline" aria-label="Order of the day">${e.timeline.map((t) => `<li><span class="timeline__time">${esc(t.time)}</span><span class="timeline__label">${esc(t.label)}</span></li>`).join('')}</ol>` : ''}
         ${e.dressCode ? `<div class="dress"><span class="dress__label">Dress code</span><span class="dress__value">${esc(e.dressCode)}</span></div>` : ''}
@@ -324,7 +324,7 @@ function rsvp(): string {
     <footer class="closing reveal">
       ${waxSeal('closing__seal')}
       <p class="closing__names script">${names}</p>
-      <p class="closing__date">${esc(C.event.dateShort)}<br>${esc(C.event.venue)}</p>
+      <p class="closing__date">${esc(C.event.dateShort)}<br>${esc(C.event.venue)}${C.event.address ? `<small class="closing__address">${esc(C.event.address)}</small>` : ''}</p>
       <p class="closing__signoff">${esc(C.closing.signoff)}</p>
       <a class="closing__top" href="#top">Back to the beginning ↑</a>
     </footer>
@@ -362,7 +362,7 @@ export function renderICS(): string {
       'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Pranshu & Nishtha//Engagement//EN', 'METHOD:PUBLISH',
       'BEGIN:VEVENT', 'UID:engagement-2026@pranshu-nishtha', 'DTSTAMP:20261001T000000Z',
       `DTSTART:${icsDate(e.startISO)}`, `DTEND:${icsDate(e.endISO)}`,
-      `SUMMARY:${fold(`Engagement · ${A} & ${B}`)}`, `LOCATION:${fold(e.hall ? `${e.hall}, ${e.venue}` : e.venue)}`,
+      `SUMMARY:${fold(`Engagement · ${A} & ${B}`)}`, `LOCATION:${fold([e.hall, e.venue, e.address].filter(Boolean).join(', '))}`,
       `DESCRIPTION:${fold(`${e.timeLabel} — Dress code: ${e.dressCode} — ${e.mapsUrl}`)}`, `URL:${e.mapsUrl}`,
       'END:VEVENT', 'END:VCALENDAR',
     ].join('\r\n') + '\r\n'

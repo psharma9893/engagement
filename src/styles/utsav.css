@@ -365,3 +365,7 @@ body { color: var(--uink); background: var(--velvet); }
 .shower__p--haldi { background: radial-gradient(ellipse at 45% 30%, #fff0a0, #f8c62e 50%, #c98a0c); }
 .shower__p--rose { background: radial-gradient(ellipse at 45% 30%, #ff6b72, #d0182e 50%, #8e0a1c); }
 .shower__p--jasmine { background: radial-gradient(ellipse at 45% 30%, #fffdf6, #fbf1dc 55%, #e8d6b0); }
+
+/* full street address: a small plain line under the venue / hall */
+.facts__address { display: block; margin-top: 4px; font-family: var(--display); font-weight: 500; font-size: 0.72em; line-height: 1.35; letter-spacing: 0.02em; color: var(--uink-soft); text-align: center; }
+.closing__address { display: block; margin-top: 4px; font-size: 0.8em; line-height: 1.4; color: #fbe2c0; }

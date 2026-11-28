@@ -19,6 +19,8 @@ export const config = {
     venue: 'Royal Pepper Resorts',
     /** Hall within the venue — shown softly under the venue on the details card ('' = hidden) */
     hall: 'Majestic Hall',
+    /** Full street address — shown under the venue on the details card and closing, and used in the calendar entry ('' = hidden) */
+    address: '87 Milestone, Jaipur - Delhi Expy, Kathuwas, Haryana 123401',
     mapsUrl: 'https://maps.app.goo.gl/r9jxGu99wenfUFJZ7',
     dressCode: 'Suits, Gowns & Good Vibes',
     /** Order of the day, shown quietly inside The Engagement card (empty list = hidden) */
