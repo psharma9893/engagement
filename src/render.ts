@@ -169,19 +169,19 @@ function coverScene(): string {
 </defs>
 <rect width="600" height="1000" fill="url(#bgG)"/><rect width="600" height="1000" fill="url(#buti)"/>
 <g transform="translate(300 390)" fill="none" stroke="#f0c45a" stroke-opacity=".2" stroke-width="1"><circle r="120"/><circle r="152"/><circle r="182"/><g fill="#f0c45a" fill-opacity=".05">${petals(16, 62, 120, 15)}${petals(24, 122, 180, 12)}</g><g fill="#f0c45a" fill-opacity=".35" stroke="none">${dots}</g></g>
-<path d="M40 190V978M560 190V978M48 190V978M552 190V978" stroke="#e0b04a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M40 190V978M560 190V978" stroke="#0b0b14" stroke-opacity=".7" stroke-width="4"/><path d="M40 190V978M560 190V978" stroke="#2f55d4" stroke-opacity=".85" stroke-width="2"/><path d="M48 190V978M552 190V978" stroke="#e0b04a" stroke-opacity=".45" stroke-width="1"/>
 <circle cx="300" cy="760" r="270" fill="url(#glowG)"/>
 ${sparkles}
 ${shikhara(232, 802, 64, 86)}${shikhara(368, 802, 64, 86)}${shikhara(300, 790, 150, 168, true)}
-<g filter="url(#raise)"><circle cx="300" cy="716" r="17" fill="#b3122a" stroke="url(#goldG)" stroke-width="2.4"/><text x="300" y="724.5" text-anchor="middle" font-family="'Tiro Devanagari Hindi', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif" font-size="22" fill="#ffd77a">ॐ</text></g>
+<g filter="url(#raise)"><circle cx="300" cy="716" r="22" fill="#0b0b14"/><circle cx="300" cy="716" r="20.5" fill="#1d3a9e" stroke="#ffe39a" stroke-width=".8"/><circle cx="300" cy="716" r="17" fill="#b3122a" stroke="url(#goldG)" stroke-width="2.4"/><text x="300" y="724.5" text-anchor="middle" font-family="'Tiro Devanagari Hindi', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif" font-size="22" fill="#ffd77a">ॐ</text></g>
 <g filter="url(#raise)">
 <path d="M252 778H348L338 766H262Z" fill="url(#stoneG)" stroke="#7a3a0c" stroke-width=".8"/><ellipse cx="300" cy="765" rx="18" ry="4.5" fill="url(#goldG)"/><circle cx="300" cy="757" r="5" fill="url(#goldG)" stroke="#7a3a0c" stroke-width=".6"/>
 <path d="M238 790H362L350 778H250Z" fill="url(#stoneG)" stroke="#7a3a0c" stroke-width=".8"/>
 <path d="M222 804H378L364 790H236Z" fill="url(#stoneG)" stroke="#7a3a0c" stroke-width=".8"/>
-<path d="M222 805H378" stroke="#b3122a" stroke-width="3.4"/><path d="M222 808.5H378" stroke="#f6c445" stroke-width="1.2" stroke-dasharray="3 2"/>
+<path d="M222 805H378" stroke="#1d3a9e" stroke-width="3.4"/><path d="M222 808.5H378" stroke="#f6c445" stroke-width="1.2" stroke-dasharray="3 2"/>
 <rect x="232" y="810" width="136" height="90" fill="url(#stoneG)" stroke="#7a3a0c" stroke-width="1"/>
 ${pillars}
-<rect x="279" y="824" width="42" height="76" fill="#b3122a" stroke="url(#goldG)" stroke-width="2"/>
+<rect x="276.5" y="821.5" width="47" height="78.5" fill="#0b0b14"/><rect x="279" y="824" width="42" height="76" fill="#1d3a9e" stroke="url(#goldG)" stroke-width="2"/>
 <rect x="285" y="832" width="30" height="68" fill="url(#doorG)"/>
 <use href="#diya" transform="translate(300 896) scale(.6)"/><g transform="translate(300 893) scale(.6)"><use class="flame" href="#flame"/></g>
 ${doorToran}
@@ -193,8 +193,8 @@ ${doorToran}
 ${kalash(128, 944, 1.15)}${kalash(472, 944, 1.15)}
 ${rangoli}
 ${diyas}
-<path d="M0 986H600" stroke="url(#goldG)" stroke-width="2"/><rect y="988" width="600" height="12" fill="#4a0812"/>
-<g filter="url(#raise)"><rect width="600" height="18" fill="url(#goldG)"/><path d="M0 18H600" stroke="#8a5a12" stroke-width="1.2"/><path d="M0 9H600" stroke="#b3122a" stroke-width="3" stroke-dasharray="10 6"/>${leaves}${swags}</g>
+<path d="M0 986H600" stroke="url(#goldG)" stroke-width="2"/><rect y="988" width="600" height="12" fill="#0b0b14"/><path d="M0 993H600" stroke="#1d3a9e" stroke-width="5"/><path d="M0 993H600" stroke="#ffe39a" stroke-width="1.4" stroke-dasharray="1.4 6"/>
+<g filter="url(#raise)"><rect width="600" height="18" fill="url(#goldG)"/><path d="M0 18.6H600" stroke="#0b0b14" stroke-width="2"/><path d="M0 9H600" stroke="#1d3a9e" stroke-width="5"/><path d="M0 9H600" stroke="#ffe39a" stroke-width="1.6" stroke-dasharray="1.6 6.4"/>${leaves}${swags}</g>
 ${ladi(150, 26, 150)}${ladi(300, 26, 104)}${ladi(450, 26, 150)}
 ${ladi(84, 26, 560, 0.9)}${ladi(516, 26, 560, 0.9)}
 </svg>`;

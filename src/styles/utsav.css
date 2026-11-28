@@ -369,3 +369,130 @@ body { color: var(--uink); background: var(--velvet); }
 /* full street address: a small plain line under the venue / hall */
 .facts__address { display: block; margin-top: 4px; font-family: var(--display); font-weight: 500; font-size: 0.72em; line-height: 1.35; letter-spacing: 0.02em; color: var(--uink-soft); text-align: center; }
 .closing__address { display: block; margin-top: 4px; font-size: 0.8em; line-height: 1.4; color: #fbe2c0; }
+
+/* =========================================================
+   ROYAL BLUE & BLACK — accents and outlines over the sindoor
+   & marigold theme: rich layered card borders (gold · black ·
+   beaded royal-blue zari band · black · gold & blue inner frame)
+   ========================================================= */
+:root {
+  --royal: #1d3a9e;
+  --royal-bright: #2f55d4;
+  --royal-deep: #0f2463;
+  --jet: #0b0b14;
+}
+
+/* cards: beaded royal-blue zari band edged in black, gold & black outer lines */
+.tile {
+  border: 9px solid var(--royal);
+  border-image: var(--royal-band) 8 / 9px round;
+  border-radius: 0;
+  box-shadow:
+    0 0 0 2px var(--ugold),
+    0 0 0 3.5px var(--jet),
+    0 0 0 5px var(--ugold-light),
+    0 2px 3px 6px rgba(var(--warm-shadow), 0.14),
+    0 14px 24px 3px rgba(var(--warm-shadow), 0.24),
+    0 32px 52px -8px rgba(var(--warm-shadow), 0.5),
+    inset 0 0 0 1.5px var(--jet),
+    inset 0 0 0 3.5px var(--ugold);
+}
+.tile::after { inset: 9px; border: 1.5px solid var(--royal); border-radius: 0; box-shadow: inset 0 0 0 2px var(--cream), inset 0 0 0 3px rgba(179, 18, 42, 0.55); }
+.tile::before { top: -45px; }
+@media (hover: hover) {
+  .js .tile.reveal.is-in:hover {
+    box-shadow:
+      0 0 0 2px var(--ugold), 0 0 0 3.5px var(--jet), 0 0 0 5px var(--ugold-light),
+      0 4px 6px 6px rgba(var(--warm-shadow), 0.14), 0 22px 32px 5px rgba(var(--warm-shadow), 0.26), 0 44px 70px -8px rgba(var(--warm-shadow), 0.55),
+      inset 0 0 0 1.5px var(--jet), inset 0 0 0 3.5px var(--ugold);
+  }
+}
+
+/* royal-blue labels, icons and dividers inside the cards */
+.eyebrow, .host__blessing, .dress__label, .timeline__time { color: var(--royal); }
+.tile .orn { color: var(--royal); }
+.facts svg, .btns--links .btn svg { color: var(--royal-bright); }
+.rsvp__label { color: var(--jet); }
+.dress, .timeline { border-top: 1.5px solid var(--royal); }
+.countdown div + div { border-left-color: var(--royal); }
+.btns--links .btn { color: var(--royal-deep); text-decoration-color: var(--royal-bright); }
+@media (hover: hover) { .btns--links .btn:hover { color: var(--sindoor); } }
+
+/* WhatsApp / Call: royal-blue pills, gold edge, black outline */
+.btn,
+.contact .btn {
+  color: #fff6e3;
+  border: 1px solid var(--ugold);
+  background: linear-gradient(#2f55d4, #1d3a9e 55%, #142c7a);
+  box-shadow: 0 0 0 1.5px var(--jet), 0 3px 6px rgba(var(--warm-shadow), 0.3), inset 0 1px 0 rgba(170, 195, 255, 0.45);
+}
+.btn svg, .contact .btn svg { color: var(--haldi); }
+.btn:active { background: var(--royal-deep); }
+@media (hover: hover) {
+  .btn:hover, .contact .btn:hover { background: linear-gradient(#3a63e6, #2445b6 55%, #183389); border-color: var(--ugold-light); }
+}
+.btns--links .btn { background: none; border: 0; box-shadow: none; }
+@media (hover: hover) { .btns--links .btn:hover { background: none; } }
+
+/* Ganesha artwork: gold · black · royal blue · gold · black frame */
+.opening__art {
+  box-shadow:
+    0 0 0 2px var(--jet),
+    0 0 0 7px var(--royal),
+    0 0 0 8.5px var(--ugold-light),
+    0 0 0 10.5px var(--jet),
+    0 34px 70px -20px rgba(20, 0, 4, 0.85);
+}
+
+/* cover card on desktop gets the same frame */
+@media (min-width: 700px) {
+  .cover__scene {
+    box-shadow: 0 0 0 2px var(--ugold), 0 0 0 4px var(--jet), 0 0 0 9px var(--royal), 0 0 0 10.5px var(--ugold-light), 0 0 0 12.5px var(--jet), 0 30px 60px rgba(20, 0, 4, 0.6);
+  }
+}
+
+/* side rails: black and royal-blue inner edge beside the marigold ladi */
+.page-border,
+.page-border--l,
+.page-border--r { box-shadow: inset -2px 0 0 var(--royal), inset -3px 0 0 var(--jet), 4px 0 12px -3px rgba(var(--warm-shadow), 0.6); }
+@media (min-width: 1100px) {
+  .page-border { box-shadow: inset -2px 0 0 var(--ugold), inset -6px 0 0 var(--royal), inset -7.5px 0 0 var(--jet), 6px 0 18px -4px rgba(var(--warm-shadow), 0.7); }
+}
+
+/* envelope screen: royal-blue frame and black outline on the envelope */
+.envelope__bg::before { border: 2px solid var(--royal-bright); outline: 1px solid var(--ugold); box-shadow: inset 0 0 0 1px var(--jet), 0 0 0 1px var(--jet); }
+.env__back { box-shadow: 0 46px 70px -26px rgba(var(--warm-shadow), 0.7), inset 0 0 0 1.5px var(--ugold), inset 0 0 0 3px var(--jet), inset 0 0 0 5px var(--royal); }
+.env__letter { box-shadow: inset 0 0 0 1px var(--ugold), inset 0 0 0 5px var(--cream), inset 0 0 0 6.5px var(--royal), 0 -6px 14px rgba(var(--warm-shadow), 0.3); }
+
+/* closing & music */
+.music { background: rgba(15, 36, 99, 0.88); border-color: var(--ugold); box-shadow: 0 0 0 1px var(--jet); }
+
+/* =========================================================
+   CARD NAMES — Cinzel Decorative in deep red, a crisp gold
+   outline and a stacked black shadow for 3D depth
+   (host card names)
+   ========================================================= */
+.host__name {
+  font-family: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  color: #8e0b1f;
+  -webkit-text-stroke: 3.2px #f0c45a;
+  paint-order: stroke fill; /* gold sits outside the letter, red fill stays full */
+  filter: none;
+  text-shadow:
+    0 1px 0 #2a0008,
+    0 2px 0 #1a0005,
+    0 3px 0 #0b0b14,
+    0 4px 0 #000,
+    0 6px 8px rgba(0, 0, 0, 0.45);
+}
+.host__name { font-size: clamp(1.575rem, 7.05vw, 2.175rem); margin-block: 0.08em; -webkit-text-stroke-width: 2.6px; }
+
+/* "with" between the names: sindoor italic set between small royal-blue rules */
+.host__to { display: flex; align-items: center; justify-content: center; gap: 12px; color: var(--sindoor); font-style: italic; }
+.host__to::before,
+.host__to::after { content: ''; width: 34px; height: 1px; background: linear-gradient(90deg, transparent, var(--royal)); }
+.host__to::after { transform: scaleX(-1); }

@@ -20,6 +20,7 @@ import '@fontsource/cormorant-garamond/latin-500-italic.css';
 import '@fontsource/cormorant-garamond/latin-600.css';
 import './styles/blush-uris.css';
 import './styles/blush.css';
+import '@fontsource/cinzel-decorative/latin-700.css'; // metallic names in the cards
 import './styles/utsav-uris.css';
 import './styles/utsav.css';
 
